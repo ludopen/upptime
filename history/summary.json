@@ -4,16 +4,16 @@
     "url": "https://www.ludotheque-savenay.fr",
     "icon": "https://icons.duckduckgo.com/ip3/www.ludotheque-savenay.fr.ico",
     "slug": "ludotheque-i-pv4",
-    "status": "down",
-    "uptime": "99.32%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.65%",
-    "uptimeYear": "99.09%",
+    "status": "up",
+    "uptime": "99.28%",
+    "uptimeDay": "64.71%",
+    "uptimeWeek": "94.96%",
+    "uptimeMonth": "98.49%",
+    "uptimeYear": "98.99%",
     "time": 1394,
-    "timeDay": 1601,
-    "timeWeek": 1433,
-    "timeMonth": 1318,
+    "timeDay": 1378,
+    "timeWeek": 1398,
+    "timeMonth": 1313,
     "timeYear": 1402,
     "dailyMinutesDown": {
       "2025-12-19": 70,
@@ -27,7 +27,7 @@
       "2026-07-19": 658,
       "2026-10-21": 243,
       "2026-11-18": 152,
-      "2026-11-29": 1
+      "2026-11-29": 508
     }
   },
   {
@@ -35,16 +35,16 @@
     "url": "https://www.ludotheque-savenay.fr",
     "icon": "https://icons.duckduckgo.com/ip3/www.ludotheque-savenay.fr.ico",
     "slug": "ludotheque-i-pv6",
-    "status": "down",
-    "uptime": "99.32%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.66%",
-    "uptimeYear": "99.09%",
-    "time": 572,
-    "timeDay": 1077,
-    "timeWeek": 867,
-    "timeMonth": 919,
+    "status": "up",
+    "uptime": "99.29%",
+    "uptimeDay": "64.72%",
+    "uptimeWeek": "94.96%",
+    "uptimeMonth": "98.50%",
+    "uptimeYear": "98.99%",
+    "time": 573,
+    "timeDay": 912,
+    "timeWeek": 852,
+    "timeMonth": 914,
     "timeYear": 662,
     "dailyMinutesDown": {
       "2025-12-19": 69,
@@ -58,7 +58,7 @@
       "2026-07-19": 653,
       "2026-10-21": 242,
       "2026-11-18": 147,
-      "2026-11-29": 0
+      "2026-11-29": 508
     }
   },
   {
@@ -66,17 +66,17 @@
     "url": "https://www.ludinoxe.fr",
     "icon": "https://icons.duckduckgo.com/ip3/www.ludinoxe.fr.ico",
     "slug": "ludinoxe",
-    "status": "down",
-    "uptime": "99.32%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.68%",
-    "uptimeYear": "99.09%",
+    "status": "up",
+    "uptime": "99.29%",
+    "uptimeDay": "64.74%",
+    "uptimeWeek": "94.96%",
+    "uptimeMonth": "98.52%",
+    "uptimeYear": "99.00%",
     "time": 1337,
-    "timeDay": 1554,
-    "timeWeek": 1243,
-    "timeMonth": 1251,
-    "timeYear": 1340,
+    "timeDay": 1357,
+    "timeWeek": 1232,
+    "timeMonth": 1248,
+    "timeYear": 1339,
     "dailyMinutesDown": {
       "2025-12-19": 69,
       "2026-05-02": 159,
@@ -89,7 +89,7 @@
       "2026-07-19": 648,
       "2026-10-21": 242,
       "2026-11-18": 142,
-      "2026-11-29": 0
+      "2026-11-29": 508
     }
   }
 ]
