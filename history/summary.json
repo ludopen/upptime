@@ -4,10 +4,10 @@
     "url": "https://www.ludotheque-savenay.fr",
     "icon": "https://icons.duckduckgo.com/ip3/www.ludotheque-savenay.fr.ico",
     "slug": "ludotheque-i-pv4",
-    "status": "up",
+    "status": "down",
     "uptime": "99.32%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.65%",
     "uptimeYear": "99.09%",
     "time": 1394,
@@ -26,7 +26,8 @@
       "2026-07-20": 591,
       "2026-07-19": 658,
       "2026-10-21": 243,
-      "2026-11-18": 152
+      "2026-11-18": 152,
+      "2026-11-29": 1
     }
   },
   {
@@ -34,13 +35,13 @@
     "url": "https://www.ludotheque-savenay.fr",
     "icon": "https://icons.duckduckgo.com/ip3/www.ludotheque-savenay.fr.ico",
     "slug": "ludotheque-i-pv6",
-    "status": "up",
+    "status": "down",
     "uptime": "99.32%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.66%",
     "uptimeYear": "99.09%",
-    "time": 571,
+    "time": 572,
     "timeDay": 1077,
     "timeWeek": 867,
     "timeMonth": 919,
@@ -56,7 +57,8 @@
       "2026-07-20": 591,
       "2026-07-19": 653,
       "2026-10-21": 242,
-      "2026-11-18": 147
+      "2026-11-18": 147,
+      "2026-11-29": 0
     }
   },
   {
@@ -64,9 +66,9 @@
     "url": "https://www.ludinoxe.fr",
     "icon": "https://icons.duckduckgo.com/ip3/www.ludinoxe.fr.ico",
     "slug": "ludinoxe",
-    "status": "up",
+    "status": "down",
     "uptime": "99.32%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.68%",
     "uptimeYear": "99.09%",
@@ -86,7 +88,8 @@
       "2026-07-20": 591,
       "2026-07-19": 648,
       "2026-10-21": 242,
-      "2026-11-18": 142
+      "2026-11-18": 142,
+      "2026-11-29": 0
     }
   }
 ]
